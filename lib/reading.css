@@ -1,0 +1,15 @@
+html,html:has(.gd),body.gd,body.textbook{--ink:#1d3432;--muted:#526862;--green:#176456;--teal:#145e54;--bg:#f3f6f2;--sheet:#fffefa;--light:#e0efe7;--mint:#e2f0e9;--line:#d8e2dc;--warm:#f6ecdb;--gold:#874b19;color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;text-rendering:optimizeLegibility}
+html[data-paper=warm],html[data-paper=warm] body{--bg:#f6f1e6;--sheet:#fffaf0;--line:#e4ddcc;--light:#ebebdb;--ink:#302f29;--muted:#645e53;--teal:#365d52;--green:#365d52;--mint:#e6ece0;background:var(--bg);color:var(--ink)}
+html[data-paper=white],html[data-paper=white] body{--bg:#f7f9fc;--sheet:#fff;--line:#dce4ee;--ink:#142330;--muted:#46596d;--teal:#18567a;--green:#18567a;--light:#e4eef7;--mint:#e4eef7;background:var(--bg);color:var(--ink)}
+html:not([data-paper=white]) :is(.panel,.panel2,.tile,.card,.yearlist,.desk,.row:not(.flat),.paperPane,.replyPane,dialog,.pick:not(.marked,.right,.wrong),.examGroup,.lineLink,textarea,input,section:not(.tl,.orange,.figure,.wrong,.right,.pro)){background-color:var(--sheet)}
+html[data-paper=warm] :is(#zscan,img#sheet){filter:sepia(.19) brightness(.98)}
+html[data-paper=green] :is(#zscan,img#sheet){filter:brightness(.974)}
+html[data-large=yes] body main :is(p:not(.hint),textarea,.pick>span,.x-read .text,.explain,.pro,.lessonText,.qstem,.x-example,.explanation){font-size:19px!important;line-height:1.85}
+html[data-large=yes] main .row b{font-size:18px}
+html[data-large=yes] main :is(small,.hint){font-size:15px!important}
+html :is(button,a,summary):focus-visible{outline:3px solid #30749c;outline-offset:2px}
+html :is(button,a){-webkit-touch-callout:none}
+body.gd .lead,body.textbook .lead{box-shadow:none;border-radius:16px}
+body.gd .panel,body.textbook .panel{border-radius:15px;box-shadow:none}
+body.gd header,body.textbook header{background:var(--bg)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
