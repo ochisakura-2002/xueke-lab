@@ -10,9 +10,11 @@
 !/lib/bench.js
 !/lib/catalog.js
 !/lib/chem.js
+!/lib/chem26.js
 !/lib/chem7.js
 !/lib/chembench.js
 !/lib/chemdata7.js
+!/lib/chemistry8.js
 !/lib/chemplus.js
 !/lib/concepts7.js
 !/lib/directory8.css
@@ -24,6 +26,7 @@
 !/lib/fields.js
 !/lib/humanlab.js
 !/lib/index8.js
+!/lib/inquire8.js
 !/lib/junior7.js
 !/lib/katex.css
 !/lib/lab.css
@@ -31,13 +34,17 @@
 !/lib/labindex.js
 !/lib/langlab.js
 !/lib/links.js
+!/lib/material8.js
 !/lib/math.js
 !/lib/mix.js
 !/lib/modern7.js
 !/lib/motion.js
+!/lib/nature8.js
 !/lib/new.css
 !/lib/optic7.js
+!/lib/other8.js
 !/lib/phy.js
+!/lib/physics8.js
 !/lib/physplus.js
 !/lib/plot.js
 !/lib/rc.js
@@ -47,6 +54,7 @@
 !/lib/sci.js
 !/lib/scilab.js
 !/lib/sensors7.js
+!/lib/stage8.js
 !/lib/thermal7.js
 !/lib/track.js
 !/lib/wires.js
