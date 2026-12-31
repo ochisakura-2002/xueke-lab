@@ -1,0 +1,49 @@
+.teach13{--forest13:#135f55;--shade13:#edf6f0;--body13:#203c39;color:var(--body13);font-size:16px;line-height:1.8;min-width:0;max-width:100%;overflow-wrap:anywhere;text-align:left}
+.teach13 *{box-sizing:border-box}
+.teach13 [hidden]{display:none!important}
+.teach13 .unit13{scroll-margin-block-start:90px;padding-block:16px;border-top:1px solid #d9e3de;min-width:0}
+.teach13 .unit13 h3{display:flex;gap:9px;align-items:center;font:650 18px/1.5 system-ui,sans-serif;margin:0 0 10px;color:#1d443f}
+.teach13 .unit13 h3>i{font:600 13px/23px system-ui,sans-serif;background:var(--shade13);border-radius:7px;color:var(--forest13);padding:1px 6px}
+.teach13 .unit13 p,.teach13 .traceItem13{font-size:inherit;line-height:1.85;color:var(--body13);margin:7px 0;white-space:pre-line;overflow-wrap:anywhere}
+.teach13 small{font-size:14px;color:#49665f}
+.teach13 .tNav13{display:flex;gap:4px;background:#e7f1eb;border-radius:12px;padding:4px;margin:11px 0 3px;max-width:540px}
+.teach13 .tNav13 button,.teach13 .options13 button,.teach13 .trace13 button,.teach13 button.hide13,.teach13 button.reveal13{border:1px solid transparent;background:transparent;min-width:0;width:auto;color:var(--forest13);border-radius:9px;min-height:42px;font:600 15px/1.5 system-ui,sans-serif;cursor:pointer;box-shadow:none;white-space:normal;word-break:normal;padding:6px;margin:0}
+.teach13 .tNav13 button{flex:1}
+.teach13 .tNav13 button:is(:hover,:focus-visible),.teach13 button.hide13,.teach13 button.reveal13{background:#fff;border-color:#c8dfd3}
+.teach13 .diagram13,.teach13 .rule13,.teach13 .trace13{border-radius:13px;border:1px solid #d0e0d8;padding:14px;background:#fff;margin:10px 0;max-width:100%}
+.teach13 .diagram13 svg{display:block;width:100%;height:auto;max-width:470px;margin:4px auto}
+.teach13 .diagram13 label{display:block;color:var(--forest13);font-size:15px}
+.teach13 .diagram13 output{float:right;font-weight:650}
+.teach13 .diagram13 input{display:block;clear:both;margin:0;width:100%;height:41px;accent-color:#14685c}
+.teach13 .options13{display:flex;flex-wrap:wrap;gap:5px}
+.teach13 .options13 button{flex:auto;border-color:#c8dcd5;font-size:14px}
+.teach13 .options13 button[aria-pressed=true]{background:var(--forest13);color:#fff}
+.teach13 .result13{font-size:15px;line-height:1.7;margin:9px 0 0;padding:10px;border-radius:8px;background:#f3f7f3}
+.teach13 .jump13{display:block;line-height:1.6;padding:11px 4px;text-decoration:none;font-weight:600;font-size:15px;color:var(--forest13)}
+.teach13 .rule13{border:0;border-left:3px solid #277569;background:var(--shade13);border-radius:0 10px 10px 0}
+.teach13 .rHead13{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--forest13)}
+.teach13 button.hide13,.teach13 button.reveal13{font-size:14px;font-weight:500;min-height:39px;padding:6px 12px}
+.teach13 .more13{margin:8px 0;padding:5px 0;background:none;border:0;border-top:1px solid #d6e4da;border-radius:0}
+.teach13 .more13 summary{font-size:15px;font-weight:600;cursor:pointer;color:var(--forest13);padding:10px 0;line-height:1.6}
+.teach13 .skill13{margin:10px 0 13px;padding:12px 15px;background:#faf3e6;color:#843c1b;border-radius:10px}
+.teach13 .traceBar13{position:relative;display:flex;gap:0;margin:0 0 10px}
+.teach13 .traceBar13:before,.teach13 .traceBar13>i{content:'';height:2px;position:absolute;top:14px;width:66.667%;background:#d9e6df;left:16.667%}
+.teach13 .traceBar13>i{width:calc(var(--pos13,0%) * .66667);background:var(--forest13);transition:width .24s ease}
+.teach13 .traceBar13 button{flex:1;z-index:1;font-size:14px;padding:0 1px;color:#51695f}
+.teach13 .traceBar13 span{display:block;margin:0 auto 5px;border-radius:50%;width:29px;line-height:29px;color:#376758;background:#e7f1ec}
+.teach13 .traceBar13 button[aria-pressed=true] span{background:#146555;color:white}
+.teach13 .traceBar13 button[aria-pressed=true]{color:var(--forest13)}
+.teach13 .traceItem13{padding:9px 0 0;border-top:1px dashed #d1e1d8;animation:read13 .22s ease}
+@keyframes read13{from{opacity:.3;transform:translateY(4px)}}
+@media(prefers-reduced-motion:reduce){.teach13 .traceItem13{animation:none}.teach13 .traceBar13>i{transition:none}}
+.teach13 .katex{display:inline-block;vertical-align:middle;max-width:100%;overflow-x:auto;overflow-y:hidden;font-size:1.08em}
+.teach13 .katex .katex-html{white-space:nowrap}
+.teach13 .unit13 .katex *{white-space:nowrap}
+.teach13 .unit13:has(.katex){min-width:0}
+[data-large=yes] .teach13{font-size:19px}
+@media(max-width:385px){.teach13 .rule13,.teach13 .diagram13,.teach13 .trace13{padding:10px}.teach13 .tNav13 button{padding-inline:2px}.teach13 .unit13 h3{font-size:17px}.teach13 .tNav13{gap:0}}
+
+.teach13 .trace13 button[data-trace13]{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:0}
+.teach13 .trace13 button[data-trace13]>span{display:block;flex:none;margin:0 auto 5px;height:29px;width:29px;text-align:center}
+.teach13 .moreRule13[hidden],.teach13 details[hidden],.teach13 .try13[hidden],.teach13 .phrase13[hidden]{display:none!important}
+.teach13 input[type=range]{touch-action:pan-y}

@@ -1,0 +1,17 @@
+.mark13{box-sizing:border-box;margin:14px 0;padding:15px;border:1px solid #c5dad1;border-radius:14px;background:#fcfffc;color:#183d36;font-size:15px;line-height:1.7;text-align:left;overflow-wrap:anywhere;min-width:0}
+.mark13 *{box-sizing:border-box}
+.mark13 .mkTop13{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.mark13 .mkTop13 strong{font-size:17px;color:#115f50}
+.mark13 .mkCount13{color:#456358;margin-bottom:6px;font-size:14px}
+.mkBar13{height:6px;border-radius:4px;background:#e2eee8;margin:9px 0}
+.mkBar13 i{display:block;background:#157663;border-radius:inherit;height:100%}
+.mkPoint13{display:grid;grid-template-columns:63px minmax(0,1fr);gap:7px;border-top:1px solid #dce6e0;padding:9px 0;font-size:15px}
+.mkPoint13>span{font-size:13px;font-weight:650;align-self:start;border-radius:6px;line-height:24px;text-align:center}
+.mkPoint13.got13>span{color:#155e4f;background:#e6f3ec}
+.mkPoint13.missed13>span{color:#843c1b;background:#fff0df}
+.mark13 .mkSmall13{color:#4d655e;font-size:13px;margin:6px 0 0;line-height:1.65}
+.mark13 .katex{font-size:1.06em;max-width:100%;overflow-x:auto;vertical-align:middle;display:inline-block}
+@media(max-width:355px){.mark13{padding:10px}.mkPoint13{grid-template-columns:57px minmax(0,1fr)}}
+
+.mark13 .mkPoint13>button[data-point13]{align-self:start;min-width:0;width:auto;min-height:43px;line-height:1.4;margin:0;padding:3px 0;background:#fff0df;color:#823b17;font:600 13px/1.5 system-ui;border:1px solid #e0b89b;border-radius:9px;text-align:center;cursor:pointer;box-shadow:none;touch-action:manipulation}
+.mark13 .mkPoint13>button[aria-pressed=true]{color:#105b4e;background:#e5f3ec;border-color:#a4cbbc}
