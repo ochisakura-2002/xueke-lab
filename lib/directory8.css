@@ -26,3 +26,7 @@
 .index8 .tail8{text-align:center;padding:16px}
 @media(max-width:660px){.index8 .stage8,.index8 .modes8{width:100%}.index8 .band8 button{padding:5px 2px;flex:1}.index8 .row8{padding:10px;gap:10px}.index8 .topics8 button{padding:5px 10px}.index8 .search8 select{width:100px}}
 
+
+.index8 .modes8 button{padding-inline:10px}
+@media(max-width:755px){.index8 .stage8,.index8 .modes8{width:100%;gap:2px}.index8 .band8 button,.index8 .modes8 button{font-size:14px;flex:1;padding:6px 1px}}
+@media(max-width:366px){.index8 .modes8 button,.index8 .filters9 button{font-size:13px;padding:6px 2px}.index8 .filters9 button{flex:1}}

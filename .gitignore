@@ -33,6 +33,7 @@
 !/lib/lab.js
 !/lib/labindex.js
 !/lib/langlab.js
+!/lib/lessons9.js
 !/lib/links.js
 !/lib/material8.js
 !/lib/math.js
@@ -47,6 +48,8 @@
 !/lib/physics8.js
 !/lib/physplus.js
 !/lib/plot.js
+!/lib/predict9.js
+!/lib/progress.js
 !/lib/rc.js
 !/lib/reading.css
 !/lib/recipes.js
@@ -55,6 +58,7 @@
 !/lib/scilab.js
 !/lib/sensors7.js
 !/lib/stage8.js
+!/lib/study9.js
 !/lib/thermal7.js
 !/lib/track.js
 !/lib/wires.js
