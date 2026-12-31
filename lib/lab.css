@@ -304,3 +304,74 @@ main.wrap nav button,#learn9{font-size:14px;padding:6px 9px}
 #study9 .model11 summary{color:#185d55;font-size:15px;line-height:1.55;font-weight:600}
 #study9 .model11[open] summary{margin-bottom:10px}
 #study9 .model11 p+p{border-top:1px solid #dbe8e0;padding-top:10px}
+/* Reading and working controls share the same bottom reach zone on phones. */
+#text12,.step12{scroll-margin-top:14px}
+#text12{margin:8px 0 22px;line-height:1.8;overflow-wrap:anywhere}
+#text12 .head12{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #d5e4dd;padding:13px 0 6px}
+#text12 h3,.quizhead9 h3{font-size:19px!important;letter-spacing:.02em}
+.mapping12>div{display:grid;grid-template-columns:minmax(0,2fr) 28px minmax(0,3fr);gap:6px;padding:12px 0;border-bottom:1px dashed #dce4df;align-items:center}
+.mapping12 b{font-weight:550;color:#235d56}
+.mapping12 i{font:20px sans-serif;color:#618678;text-align:center}
+.definition12,#study9 p.recall12{border-left:3px solid #1c7668;background:#eef6f1;padding:14px 16px;margin:12px 0}
+.definition12 b,.tips12 b{color:#146154}
+#text12 .definition12 p{margin:4px 0 0}
+.tips12{margin:14px 0 4px}
+#text12 details.references12{background:none;border:0;margin:6px 0;padding:0;color:#56716b}
+#text12 .references12 summary,#text12 .references12 a{font-size:14px;font-weight:400;line-height:2.4;color:#426861}
+#other11 .tiers12{display:flex;gap:6px;max-width:490px;margin-bottom:12px}
+#other11 .tiers12 button{flex:1;min-width:0;padding:4px 0;font-size:15px;line-height:1.4;border-color:#d4dfd9}
+#other11 .tiers12 button[aria-pressed=true]{background:#e6f3ed;color:#135447;border-color:#3d897b;font-weight:650}
+#other11 .tiers12 small{display:inline;color:inherit}
+#other11 .step12{border-top:1px solid #dce4df;padding:15px 0 5px;overflow-wrap:anywhere}
+#other11 .step12:first-child{border:0;padding-top:0}
+.step12>b,.step12 .mark12{font-size:14px;color:#21685c}
+.step12 .mark12{float:right;font-weight:600}
+.prompt12{display:block;clear:both}
+#other11 .no12,#other11 .miss12{color:#934322}
+#other11 .miss12{background:#fcf0e6}
+.feedback12{margin:0 0 7px;color:#26564d;font-size:15px;overflow-wrap:anywhere}
+#other11 .line11 input{width:125px;min-width:92px}
+#other11 details.whole12{padding:12px 0 0;border-top:1px solid #dae6dd}
+#rail12{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:6;width:min(470px,100%);border:1px solid #d6e4dc;background:white;box-shadow:0 -3px 16px #1b3c3510;display:flex;padding:5px;border-radius:16px}
+#rail12 button{display:flex;gap:7px;align-items:center;justify-content:center;flex:1;border:none;font-size:15px;color:#46635b;background:white;padding:6px;min-height:44px}
+#rail12 button[aria-current=true]{color:#105f52;background:#e5f3ec;font-weight:650}
+#rail12 svg{stroke:currentColor;stroke-width:1.8;fill:none;width:21px;height:21px;stroke-linecap:round;stroke-linejoin:round}
+body.focus #rail12,body:has(#capture11:not([hidden])) #rail12,body:has(#other11 input:focus,#other11 textarea:focus) #rail12{display:none}
+body.learning12:not(.focus) main{padding-bottom:calc(106px + env(safe-area-inset-bottom))}
+html:has(#rail12){scroll-padding-bottom:90px}
+body #message{bottom:112px}
+#capture11:not([hidden]){position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(680px,100%);max-height:48dvh;overflow:auto;padding:4px 12px calc(6px + env(safe-area-inset-bottom));margin:0;box-shadow:0 -3px 12px #153d3014;z-index:8;border-radius:12px 12px 0 0}
+#capture11 details{margin:0;padding:2px}
+#capture11 .line11{margin:2px 0;flex-wrap:nowrap;gap:5px}
+#capture11 button{flex:1;padding:4px 0}
+body:has(#capture11:not([hidden])) main{padding-bottom:190px}
+@media(max-width:810px){
+ #rail12{bottom:0;border-radius:0;border:none;border-top:1px solid #d5ded8;padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+ #rail12 button{flex-direction:column;gap:3px;min-height:51px;font-size:13px;line-height:1.1;padding:4px;border-radius:9px}
+ #learnpane{border-radius:13px}
+ #learnpane .pad9{padding:14px}
+ .mapping12>div{display:block;padding:10px 0}
+ .mapping12 i{display:none}
+ .mapping12 span:not(.katex *){min-width:0}
+ .mapping12>div>span{display:block;padding-left:13px;border-left:2px solid #bfdbce;margin-top:5px}
+ .definition12{padding:12px}
+ body:has(#capture11:not([hidden])) #canvas{max-height:none}
+ #study9 .test9,#other11 .task11{padding:12px}
+ #other11 .shot11 button{padding-inline:2px}
+}
+@media(max-width:365px){#learnpane .pad9{padding:10px}#other11 .task11{padding:9px}#other11 .line11 button{padding-inline:8px}#other11 .tiers12 button{font-size:14px}}
+@media(max-height:450px){#rail12 button{flex-direction:row;min-height:36px}#rail12{bottom:0}#capture11:not([hidden]){max-height:35dvh}}
+
+@media(min-width:811px){
+ body.learning12:not(.focus) main{padding-bottom:110px}
+ #rail12{top:0;bottom:auto;left:auto;right:max(2vw,calc((100vw - 1150px)/2));width:min(39vw,450px);transform:none;border-radius:0 0 14px 14px}
+ #rail12 button{min-width:0;padding:4px 2px}
+ body.learning12 header .top a:last-child{margin-right:min(40vw,466px)}
+ .learning12 #text12,.learning12 .workspace,.learning12 .step12{scroll-margin-top:70px}
+}
+body.learning12 #study9 .definition12 p,body.learning12 #study9 .task11 p,body.learning12 #study9 .solve9 p{font-size:16px;color:#203936}
+body.learning12 #study9 .sol11{scroll-margin-top:72px}
+@media(max-width:810px){body:has(#capture11:not([hidden])):not(.focus) #canvas{position:relative;top:auto}.workspace{scroll-margin-top:6px}}
+.params12>div{display:flex;gap:7px;justify-content:space-between;border-bottom:1px solid #dce6df;padding:5px 0;font-size:14px;overflow-wrap:anywhere}
+.params12>div>b{text-align:right;color:#23544d}
+@media(min-width:811px){body.learning12 header .top{display:flex;justify-content:flex-start;gap:18px}body.learning12 header .top a:last-child{margin:0}}
