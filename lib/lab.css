@@ -259,3 +259,48 @@ main.wrap nav button,#learn9{font-size:14px;padding:6px 9px}
 #read .target10 strong{color:#125448}
 .guess9 button.miss10{background:#fff1e7;color:#853e16;border-color:#b2653c;opacity:1}
 
+#capture11,#other11,#modes11,.sol11{scroll-margin-top:70px}
+#study9 [hidden],#capture11[hidden]{display:none!important}
+#allscore11,#score9{font-size:14px;color:#45645a}#score9{margin:10px 0 7px}
+#modes11{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:4px;gap:2px;border-radius:13px;background:#eaf1ec;margin-bottom:12px;max-width:650px}
+#modes11:empty{display:none}
+#modes11 button{padding:6px 0;min-height:53px;white-space:normal;border:1px solid transparent;background:transparent;border-radius:9px;font-size:15px;color:#21433b;line-height:1.45;font-weight:650}
+#modes11 small{display:block;font-size:12px;font-weight:400}
+#modes11 button[aria-pressed=true]{background:#155d52;color:#fff;box-shadow:0 1px 3px #36554914}
+.task11,#capture11{border:1px solid #d3e1da;border-radius:12px;padding:15px;max-width:795px;background:#fcfdfb;overflow-wrap:anywhere}
+#capture11{background:#f0f7f2;margin-bottom:12px;line-height:1.65}
+#capture11 details,#other11 details{background:transparent;padding:4px 0;margin:0 0 9px;border:0}
+#capture11 summary,#other11 summary{font-size:15px;font-weight:600;color:#225653}
+.line11{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin:9px 0}
+#other11 textarea,.line11 input,.shot11 select{font:inherit;font-size:16px;padding:9px 10px;color:#1b372e;border:1px solid #b9cfc6;border-radius:8px;background:white;min-width:0;max-width:100%;box-sizing:border-box;line-height:1.55}
+#other11 textarea{resize:vertical;width:100%;display:block;margin:10px 0;min-height:96px}
+#other11 input:focus,#other11 textarea:focus{outline:2px solid #297666;outline-offset:1px}
+.line11 input{flex:1;min-height:45px}
+#other11 [readonly]{background:#f1f4f1}
+#other11 button,#capture11 button{min-height:42px;padding:7px 12px;font-size:15px;background:white;color:#185f51;border:1px solid #a3c5b9;border-radius:9px;white-space:normal}
+#other11 button.main11,#capture11 button.main11{color:white;background:#175d52;border-color:#175d52}
+#err11,#warn11{color:#92480f;font-size:14px}
+#other11 small,#capture11 small{color:#4a675d;font-size:13px;line-height:1.55;display:block}
+#other11 .hint11{margin-top:12px}
+.sol11,.calc11{margin:12px 0;padding:14px;background:#edf5f0;border-radius:9px}
+#other11 fieldset{border:0;padding:9px 0;margin:0;min-width:0}
+#other11 legend{font-weight:600;padding:2px 0}
+#other11 fieldset label{display:flex;align-items:center;gap:9px;min-height:44px;border-top:1px solid #d5e4db;padding:5px 0;line-height:1.55}
+#other11 input[type=checkbox]{flex:none;width:21px;height:21px;accent-color:#186759;margin:0}
+.pair11{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.shot11{border:1px solid #d5e2d9;border-radius:8px;padding:8px;font-size:14px}
+.shot11>div{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+.shot11 select,.shot11 button{flex:1 0 95px}
+.sheet11{font-size:14px}.sheet11 table{border-collapse:collapse;table-layout:fixed;width:100%;margin:10px 0}
+.sheet11 td,.sheet11 th{font-size:14px;padding:7px 5px;line-height:1.6;border-bottom:1px solid #dce6df;overflow-wrap:anywhere;text-align:left}
+.sheet11 thead th{background:#eaf2ed;color:#254b41}
+.sheet11 td:last-child{color:#975415}
+@media(max-width:550px){.task11,#capture11{padding:10px}#other11 button,#capture11 button{font-size:14px;padding:7px 8px}.sol11,.calc11{padding:10px}.line11{gap:5px}.shot11 select{padding:5px}.shot11 button,.shot11 select{width:100%}.line11 input{width:130px}.shot11{font-size:13px}}
+
+#modes11 button[aria-pressed=true] small{color:#ddf4ea}
+#study9 .tip11{padding:9px 10px;font-size:14px;line-height:1.6;color:#21544a;background:#e7f3ed;border-radius:8px}
+#capture11{position:relative}#other11 button,#capture11 button{touch-action:manipulation}
+#study9 .model11{border:1px solid #ccdeda;border-radius:9px;padding:10px 12px;margin:12px 0 0;background:#fafdfb}
+#study9 .model11 summary{color:#185d55;font-size:15px;line-height:1.55;font-weight:600}
+#study9 .model11[open] summary{margin-bottom:10px}
+#study9 .model11 p+p{border-top:1px solid #dbe8e0;padding-top:10px}
